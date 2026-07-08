@@ -6,7 +6,7 @@ The AW-Checker tool and its installation guidelines can be found in the [AW-Chec
 
 The traces of our experiments are in the [Traces folder](Traces).
 
-The extended AWSIM-Labs and AWSIM-Script can be found at: https://github.com/duongtd23/AWSIM-Labs/tree/awsim-script.
+The extended AWSIM-Labs and AWSIM-Script can be found at: https://github.com/duongtd23/AWSIM-Labs.
 
 The language grammar of AWSIM-Script and the Experimental results of the second run are reported in PDF files `AWSIM-Script-Language-Grammar` and `Second-Run-Report`, respectively.
 
